@@ -1,0 +1,54 @@
+USE CASE PROMPT TEMPLATE
+========================
+
+Copy everything below the line, fill in the [brackets] and send it.
+
+------------------------------------------------------------------------
+
+Write a use case for the user story below. Project context: Artiminium, a
+Medium-style platform for visual arts exhibitions in Coimbra (articles,
+critiques, comments and an event aggregator).
+
+USER STORY:
+[ID]: As a [role], I want [goal], so that [benefit].
+Acceptance criteria:
+- [criterion 1]
+- [criterion 2]
+
+Include ALL of these sections, in this order:
+
+1. Title: "UC-[number]: [Verb + Object]". It must be a short active
+   goal stated from the actor's point of view (e.g. "Consult Exhibitions
+   Open Today"), not a system function or a screen name.
+2. Related user story (ID).
+3. Scope (the system) and Level (user goal / subfunction / summary).
+4. Primary actor.
+5. Secondary actors: any person or external system the system interacts
+   with during the use case. If there is none, say so and explain who are
+   only stakeholders.
+6. Description: a full paragraph explaining what happens from start to
+   end, what the actor achieves and whether data is changed.
+7. Stakeholders and interests: every actor and stakeholder, with what each
+   one wants from this use case.
+8. Trigger.
+9. Preconditions.
+10. Postconditions: success guarantee AND minimal guarantee (what is
+    guaranteed even if it fails).
+11. Main flow as a TWO-COLUMN TABLE: "Actor" | "System". Numbered steps,
+    one action per row, every actor action followed by a system response.
+    The flow must end with an explicit exit step ("The use case ends").
+12. Alternative flows: numbered after the step they branch from (e.g. 5a,
+    7b). Each one must say how it ENDS or WHERE IT RETURNS
+    ("returns to step X", "continues at step X", "the use case ends",
+    "UC-xx begins").
+13. Exceptions (errors/failures): same numbering, each with a retry or
+    return point and a way to end without success.
+14. A "*a. At any step" extension for leaving/cancelling.
+15. Business rules: numbered (BR-01, BR-02...), stated precisely.
+
+Rules:
+- Stay faithful to the user story and acceptance criteria. If you add
+  anything beyond them, point it out at the end so I can remove it.
+- Use consistent step numbers between the main flow and the extensions.
+- Write in [English / Portuguese].
+- Plain text/markdown, no Typst or LaTeX.
