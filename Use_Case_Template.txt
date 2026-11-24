@@ -6,7 +6,7 @@ Copy everything below the line, fill in the [brackets] and send it.
 ------------------------------------------------------------------------
 
 Write a use case for the user story below. Project context: Artiminium, a
-Medium-style platform for visual arts exhibitions in Coimbra (articles,
+Medium-style platform for cultural events in Coimbra (articles,
 critiques, comments and an event aggregator).
 
 USER STORY:
