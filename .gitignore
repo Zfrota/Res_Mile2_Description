@@ -1,1 +1,11 @@
+# Report: edited in the online Typst project
 /report
+
+# Old drafts and course material: kept locally, not in the repository
+/drafts
+/classes_context*/
+/RS2026_Course_Plan_v1.pdf
+
+# Python
+__pycache__/
+*.pyc
