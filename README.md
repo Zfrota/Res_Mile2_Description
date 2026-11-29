@@ -11,6 +11,7 @@ are not the report:
 | `dev/artiminium/` | Executable BDD scenarios (behave) for use cases UC-01 to UC-04, with the central data model. See its [README](dev/artiminium/README.md). |
 | `Use_Case_Template.txt` | The template the use cases were written with. |
 | `RES-M1-AlexandreFaustino_AndreMelo_JoseFrota.pdf` | The Milestone 1 report, which this milestone builds on. |
+| `RES-M2-AlexandreFaustino_AndreMelo_JoseFrota.pdf` | The Milestone 2 report, which this milestone is about. |
 
 ## Run the scenarios
 
